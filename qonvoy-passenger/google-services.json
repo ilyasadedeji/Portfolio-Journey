@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "106416323380",
+    "project_id": "qonvoy-51cc8",
+    "storage_bucket": "qonvoy-51cc8.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:106416323380:android:4c703f9a0a3cd4b2f08361",
+        "android_client_info": {
+          "package_name": "com.qafamtech.qonvoy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_OH5o1aaTQ_UTtmxLtIKQRdlkZ0b9jdk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
